@@ -1,0 +1,17 @@
+MAX_TOKENS = 800
+TEMPERATURE = 0.2
+
+EXIT_KEYWORDS = [
+    "exit",
+    "quit",
+    "bye",
+    "goodbye",
+    "stop",
+    "end interview"
+]
+
+MAX_TECH_STACK_SIZE = 50
+MAX_QUESTIONS_OVERALL = 12
+MAX_QUESTIONS_PER_TECH = 4
+MAX_FRESHER_QUESTIONS = 4
+MAX_EXPERIENCED_QUESTIONS = 6
